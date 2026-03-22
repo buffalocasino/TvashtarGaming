@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm run:*)",
+      "Bash(sed -i 's/<label class=\"\"tb-label\"\">/<span class=\"\"tb-label\"\">/g; s/<\\\\/label>/<\\\\/span>/g' src/App.svelte)",
+      "Bash(sed -i 's|<label>\\\\\\(.*\\\\\\)</label>|<span class=\"\"cfg-lbl\"\">\\\\1</span>|g' src/App.svelte)",
+      "Bash(curl -s http://localhost:5174)",
+      "Bash(find C:UserstrevoDesktop -maxdepth 3 -type d -iname *stake* -o -iname *engine* -o -iname *sdk*)",
+      "Bash(find /c/Users/trevo -type f -name *.md)",
+      "Bash(find /c/Users/trevo/Desktop -type f \\\\\\(-name manifest* -o -name *config* -o -name *paytable* -o -name *reel* \\\\\\))",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:stakeengine.github.io)",
+      "WebSearch"
+    ]
+  }
+}

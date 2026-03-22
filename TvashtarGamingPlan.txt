@@ -1,0 +1,13 @@
+check list 
+
+to add to Tvashtar Slot Editor 
+
+symbols are named for the premade stake-engine web-sdk
+easy and efficient way to add background image , and then seperately add different background animations etc...
+a way to animate symbols for certain things like a win, bonus, near miss etc.
+can make the bottom animation map minimizeable 
+add a way to save and export easily to be able to use in stake-engine compatible with the web-sdk and the math-sdk
+add auto remove background / make images have transparent backgrounds
+
+
+ 
